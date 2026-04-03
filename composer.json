@@ -1,0 +1,62 @@
+{
+    "name": "digitaltunnel/arabic-toolkit",
+    "description": "Arabic name transliteration and money-to-words conversion for Laravel.",
+    "keywords": [
+        "laravel",
+        "arabic",
+        "transliteration",
+        "money",
+        "currency",
+        "number-to-words"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "DigitalTunnel",
+            "email": "hey@digitaltunnel.net"
+        }
+    ],
+    "support": {
+        "email": "hey@digitaltunnel.net",
+        "issues": "https://github.com/digital-tunnel/arabic-toolkit/issues",
+        "source": "https://github.com/digital-tunnel/arabic-toolkit"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "pestphp/pest": "^3.0",
+        "pestphp/pest-plugin-laravel": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "DigitalTunnel\\ArabicToolkit\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DigitalTunnel\\ArabicToolkit\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DigitalTunnel\\ArabicToolkit\\Providers\\ArabicToolkitServiceProvider"
+            ],
+            "aliases": {
+                "ArabicToolkit": "DigitalTunnel\\ArabicToolkit\\Facades\\ArabicToolkit"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
